@@ -13,8 +13,6 @@
 - 深刷模式修复
 - SPLLoader / UBoot / TrustOS 刷写恢复
 
-仅提供 Release 版本，不提供源码。
-
 ---
 
 ## 支持设备
